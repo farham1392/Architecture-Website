@@ -1,0 +1,264 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic dual-theme variables (Warm Smoked Limestone Light / Obsidian & Brushed Gold Dark) */
+:root {
+  --canvas: #EDE6DA;
+  --surface: #E2D9C9;
+  --border: #CBBFA9;
+  --on-surface: #1A1714;
+  --muted: #5B5349;
+
+  --gold: #A67C2E;
+  --gold-hover: #8C6622;
+  --gold-soft: rgba(166, 124, 46, 0.11);
+  --on-gold: #FAF6EE;
+
+  --band-canvas: #171411;
+  --band-surface: #221E19;
+  --band-border: #362F26;
+  --band-on-surface: #F4EFE6;
+  --band-muted: #BEB3A4;
+
+  --status-success: #2F6B4F;
+  --status-error: #9B342E;
+
+  --scrollbar-track: #E2D9C9;
+  --scrollbar-thumb: #B8A78D;
+}
+
+.dark {
+  --canvas: #12100E;
+  --surface: #1A1713;
+  --border: #2E2820;
+  --on-surface: #F4EFE6;
+  --muted: #B8AD9E;
+
+  --gold: #C8A252;
+  --gold-hover: #DBB868;
+  --gold-soft: rgba(200, 162, 82, 0.11);
+  --on-gold: #14120F;
+
+  --band-canvas: #0D0B09;
+  --band-surface: #171410;
+  --band-border: #2A241C;
+  --band-on-surface: #F4EFE6;
+  --band-muted: #B5AA9B;
+
+  --status-success: #64A986;
+  --status-error: #D97A73;
+
+  --scrollbar-track: #12100E;
+  --scrollbar-thumb: #3B3226;
+}
+
+@theme inline {
+  --color-bronze: var(--gold);
+  --color-bronze-hover: var(--gold-hover);
+  --color-gold-soft: var(--gold-soft);
+  --color-success: var(--status-success);
+  --color-error: var(--status-error);
+
+  --color-light-canvas: var(--canvas);
+  --color-light-surface: var(--surface);
+  --color-light-border: var(--border);
+  --color-light-on-surface: var(--on-surface);
+  --color-light-muted: var(--muted);
+  --color-light-primary: var(--gold);
+  --color-light-on-primary: var(--on-gold);
+
+  --color-dark-canvas: var(--band-canvas);
+  --color-dark-surface: var(--band-surface);
+  --color-dark-border: var(--band-border);
+  --color-dark-on-surface: var(--band-on-surface);
+  --color-dark-muted: var(--band-muted);
+  --color-dark-primary: var(--gold);
+  --color-dark-on-primary: var(--on-gold);
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Vazirmatn", "Manrope", system-ui, sans-serif;
+  --font-title: "Vazirmatn", "Manrope", system-ui, sans-serif;
+  --font-body: "Vazirmatn", "Manrope", system-ui, sans-serif;
+  --font-label: "Vazirmatn", "Manrope", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 24px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 64px;
+  --spacing-3xl: 96px;
+  --spacing-4xl: 128px;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 1.25;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 1.25;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 1.25;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 1.25;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 1.25;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-md: 20px;
+  --text-title-md--line-height: 1.25;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.75;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.75;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 1.4;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 13px;
+  --text-label-sm--line-height: 1.5;
+  --text-label-sm--font-weight: 400;
+}
+
+html[lang="en"] body {
+  font-family: "Manrope", system-ui, sans-serif;
+}
+
+html[lang="en"] h1,
+html[lang="en"] h2,
+html[lang="en"] blockquote {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+html[lang="en"] h1 {
+  letter-spacing: -0.015em;
+}
+
+/* Soft architectural gold ambient wash to add warmth and depth */
+.ambient-gold-hero {
+  background-image:
+    radial-gradient(60% 55% at 18% 12%, color-mix(in srgb, var(--gold) 11%, transparent), transparent 72%),
+    radial-gradient(45% 45% at 88% 85%, color-mix(in srgb, var(--gold) 7%, transparent), transparent 70%);
+}
+
+.ambient-gold-band {
+  background-image:
+    radial-gradient(50% 60% at 80% 50%, color-mix(in srgb, var(--gold) 10%, transparent), transparent 75%);
+}
+
+.dark .ambient-gold-hero {
+  background-image:
+    radial-gradient(60% 55% at 18% 12%, rgba(200, 162, 82, 0.12), transparent 72%),
+    radial-gradient(45% 45% at 88% 85%, rgba(200, 162, 82, 0.06), transparent 70%);
+}
+
+.dark .ambient-gold-band {
+  background-image:
+    radial-gradient(50% 60% at 80% 50%, rgba(200, 162, 82, 0.11), transparent 75%);
+}
+
+/* Refined gold shimmer rule for header datum */
+.gold-datum-bar {
+  background: linear-gradient(90deg, var(--gold) 0%, #E3C376 50%, var(--gold) 100%);
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+@keyframes marquee-ltr {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track-rtl {
+  display: flex;
+  width: max-content;
+  animation: marquee-rtl 36s linear infinite;
+}
+
+.marquee-track-ltr {
+  display: flex;
+  width: max-content;
+  animation: marquee-ltr 36s linear infinite;
+}
+
+.marquee-container:hover .marquee-track-rtl,
+.marquee-container:hover .marquee-track-ltr {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track-rtl,
+  .marquee-track-ltr {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Subtle luxury scrollbar synced with theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}

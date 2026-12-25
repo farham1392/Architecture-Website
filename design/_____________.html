@@ -1,0 +1,688 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سارنگ — خدمات</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cd27327d84cdf359===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bronze': '#9E5B3C',
+        'bronze-hover': '#80472E',
+        'success': '#2F6B4F',
+        'error': '#9B342E',
+        'light-canvas': '#F4F0E8',
+        'light-surface': '#EAE3D6',
+        'light-border': '#D5CCBC',
+        'light-on-surface': '#1B1917',
+        'light-muted': '#665F56',
+        'light-primary': '#9E5B3C',
+        'light-on-primary': '#F4F0E8',
+        'dark-canvas': '#191816',
+        'dark-surface': '#24221E',
+        'dark-border': '#36332D',
+        'dark-on-surface': '#F4F0E8',
+        'dark-muted': '#B8B0A4',
+        'dark-primary': '#9E5B3C',
+        'dark-on-primary': '#F4F0E8',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '6px',
+      },
+      spacing: {
+        'xs': '8px',
+        'sm': '16px',
+        'md': '24px',
+        'lg': '32px',
+        'xl': '48px',
+        '2xl': '64px',
+        '3xl': '96px',
+        '4xl': '128px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.25', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '1.25', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '1.25', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '1.7', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.7', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '1.4', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '1.5', fontWeight: '400' }],
+        'en-display': ['36px', { lineHeight: '1.2', fontWeight: '600' }],
+        'en-display-mobile': ['28px', { lineHeight: '1.2', fontWeight: '600' }],
+        'en-label': ['13px', { lineHeight: '1.4', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'reveal': '750ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-canvas text-light-on-surface font-body antialiased selection:bg-bronze selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Ultra-thin Scroll Progress Line + Sticky Header (Exact 3-Zone RTL Contract) -->
+    <div class="sticky top-0 z-50 bg-light-canvas border-b border-light-border">
+      <div class="w-full h-0.5 bg-light-border relative overflow-hidden">
+        <div id="scroll-datum" class="h-full bg-bronze origin-right transition-transform duration-micro ease-micro" style="transform: scaleX(0.18);"></div>
+      </div>
+      <header class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl h-20 flex items-center justify-between gap-md">
+        <!-- Zone 1 (Right / Start): Wordmark only -->
+        <a href="../sareng-home/SarengHome.html" class="font-headline text-headline-md text-light-on-surface tracking-tight whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+          <span data-design-text-token="headline-md">سارنگ</span>
+        </a>
+
+        <!-- Zone 2 (Center): 3 single-line text links -->
+        <nav aria-label="منوی اصلی">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-lg md:gap-xl">
+            <li>
+              <a href="../sareng-home/SarengHome.html" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">خانه</span>
+              </a>
+            </li>
+            <li>
+              <a href="../sareng-about/SarengAbout.html" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">درباره ما</span>
+              </a>
+            </li>
+            <li>
+              <a href="#hero" aria-current="page" class="font-label text-label-lg text-light-on-surface border-b-2 border-bronze pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">خدمات</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Zone 3 (Left / End): Primary CTA + subtle language toggle -->
+        <div class="flex items-center gap-md">
+          <button id="lang-toggle" type="button" class="font-label text-label-sm text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro whitespace-nowrap px-xs py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-label="تغییر زبان به انگلیسی">
+            <span data-design-text-token="label-sm">EN | فا</span>
+          </button>
+          <a href="../sareng-consultation/SarengConsultation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-md py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">درخواست مشاوره</span>
+          </a>
+        </div>
+      </header>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- 2. Editorial Page Hero (Split Introduction) -->
+      <section id="hero" class="bg-light-canvas py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch gap-lg lg:gap-xl">
+            <!-- Right Column -->
+            <div class="lg:col-span-6 flex flex-col justify-between gap-xl py-sm">
+              <div class="flex flex-col gap-md">
+                <p class="font-label text-label-sm text-light-muted" data-design-text-token="label-sm">
+                  خدمات تخصصی · از امکان‌سنجی تا تحویل کلید
+                </p>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                  راه‌حل یکپارچه طراحی معماری و ساخت‌وساز
+                </h1>
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-muted max-w-prose text-pretty">
+                  ما تمام مراحل شکل‌گیری یک بنا — از تحلیل زمین و خلق کانسپت تا محاسبات سازه، مدیریت ساخت و معماری داخلی — را با یک تیم هماهنگ و استاندارد اجرایی واحد پیش می‌بریم.
+                </p>
+              </div>
+
+              <div class="pt-sm">
+                <a href="../sareng-consultation/SarengConsultation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-lg py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">درخواست برآورد پروژه</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Left Column -->
+            <div class="lg:col-span-6">
+              <div class="w-full h-full min-h-[380px] overflow-hidden rounded border border-light-border bg-light-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAL6spFPaYpi7ZiV51plvHoOugz0kb-6zOw4A7eEp-8jXapLIylrQzTRnMb_CGu7dwRZo-Sr5YehW1AgjnxGAJlP1LBXm_iO_rVbcpwmHtM-usnnLBcUeedYNIFxon_grH9ddaiyooxGKl9ZnuAYtawuSCKPTwcpbePvHBa9hBjTVP_pd85SKCqmbF5aawBewLAiI-oHc4inOvz7Z7f9WAhB8Z1h03DfsYUcfUuB3r4plaQJqEJPw" alt="نقشه‌های معماری، نمونه سنگ تراورتن، کولیس برنجی و ماکت چوبی روی میز طراحی آفتاب‌گیر" class="w-full h-full object-cover" data-stitch-original-src="dfb70de82fc0d2d9===../../images/services_hero.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Core Disciplines (4 Numbered Editorial Rows 01–04) -->
+      <section aria-label="حوزه‌های تخصصی خدمات" class="bg-light-canvas border-t border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            حوزه‌های تخصصی خدمات
+          </h2>
+
+          <div class="divide-y divide-light-border border-t border-b border-light-border">
+            <!-- 01 (Expanded) -->
+            <div class="py-xl">
+              <button type="button" class="disc-trigger w-full grid grid-cols-12 items-center gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="true">
+                <span class="col-span-2 md:col-span-1 font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۱.</span>
+                <h3 class="col-span-8 md:col-span-10 font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">طراحی معماری و کانسپت</h3>
+                <span class="col-span-2 md:col-span-1 flex justify-end">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface disc-icon" aria-hidden="true">remove</span>
+                </span>
+              </button>
+
+              <div class="disc-panel pt-lg grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+                <div class="lg:col-span-7 flex flex-col gap-lg">
+                  <p class="font-body text-body-lg text-light-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                    خلق فضاهایی دقیق بر پایه اقلیم، کاربری و شخصیت منحصربه‌فرد هر زمین با هدف افزایش ماندگاری و ارزش بلندمدت بنا.
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-lg pt-md border-t border-light-border">
+                    <div class="flex flex-col gap-xs">
+                      <span class="font-label text-label-sm text-light-muted" data-design-text-token="label-sm">خروجی‌های کلیدی</span>
+                      <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                        مطالعات فاز صفر و امکان‌سنجی · طراحی کانسپت و مدلسازی سه‌بعدی · نقشه‌های فاز یک و دو · پرونده اخذ مجوز و تاییدیه نما
+                      </p>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                      <span class="font-label text-label-sm text-light-muted" data-design-text-token="label-sm">مدت زمان تقریبی</span>
+                      <p class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">
+                        ۲ تا ۴ ماه (وابسته به متراژ)
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                  <div class="overflow-hidden rounded border border-light-border bg-light-surface aspect-[16/9]">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8thzGxtzlm0dE-TLpadtQiSi5tIOxwiFz6KiYxUu2n4IaqH3MooYqRwuE7Y0Guzih347B4BrnekY8ZcIXuE5MAFglEk8OP1jf84CWg3Ie8JwmNir_1yGuzl9kMGp_IWzdflcI5ZMNRgq8Km2Wh9BKxkadQDmkmJfHPO8EqOUFMuFeOpdQ8oUGX1AV6BBgqUlkseGJZPWN8oeGCecD8zHOU72sLYCLwjdbyBOfoSVKHZ3xRsQVorELB-Z1" alt="طراحی دستی نمای معماری در کنار ماکت چوبی در نور طبیعی" class="w-full h-full object-cover" data-stitch-original-src="250f7d2965834949===../../images/discipline_sketch.jpg">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 02 (Collapsed) -->
+            <div class="py-lg">
+              <button type="button" class="disc-trigger w-full grid grid-cols-1 md:grid-cols-12 items-center gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="false">
+                <span class="md:col-span-1 font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۲.</span>
+                <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">مهندسی سازه و تأسیسات</h3>
+                <p class="md:col-span-6 font-body text-body-md text-light-muted tabular-nums text-pretty" data-design-text-token="body-md">
+                  محاسبات لرزه‌ای بهینه، هماهنگی کامل با سیستم BIM و طراحی تأسیسات مکانیکی و برقی کم‌مصرف. · ۱.۵ تا ۳ ماه
+                </p>
+                <span class="md:col-span-1 flex justify-end">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface disc-icon" aria-hidden="true">add</span>
+                </span>
+              </button>
+              <div class="disc-panel pt-md max-w-prose" hidden>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  مدل‌سازی یکپارچه سازه و تأسیسات در محیط BIM پیش از آغاز عملیات اجرایی، تداخل‌های کارگاهی را به حداقل می‌رساند و مصرف انرژی ساختمان را بهینه می‌کند.
+                </p>
+              </div>
+            </div>
+
+            <!-- 03 (Collapsed) -->
+            <div class="py-lg">
+              <button type="button" class="disc-trigger w-full grid grid-cols-1 md:grid-cols-12 items-center gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="false">
+                <span class="md:col-span-1 font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۳.</span>
+                <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">مدیریت ساخت و اجرای کلیدتحویل</h3>
+                <p class="md:col-span-6 font-body text-body-md text-light-muted tabular-nums text-pretty" data-design-text-token="body-md">
+                  اجرای صفر تا صد با سرپرستی کارگاهی تمام‌وقت، گزارش‌دهی مالی ماهانه و پایبندی کامل به برنامه زمانی. · ۱۰ تا ۲۴ ماه
+                </p>
+                <span class="md:col-span-1 flex justify-end">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface disc-icon" aria-hidden="true">add</span>
+                </span>
+              </button>
+              <div class="disc-panel pt-md max-w-prose" hidden>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  تامین مستقیم مصالح از معادن و کارخانه‌های معتبر، کنترل کیفیت روزانه اتصالات و ارائه گزارش شفاف پیشرفت پروژه به کارفرما.
+                </p>
+              </div>
+            </div>
+
+            <!-- 04 (Collapsed) -->
+            <div class="py-lg">
+              <button type="button" class="disc-trigger w-full grid grid-cols-1 md:grid-cols-12 items-center gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="false">
+                <span class="md:col-span-1 font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۴.</span>
+                <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">معماری داخلی و متریال‌شناسی</h3>
+                <p class="md:col-span-6 font-body text-body-md text-light-muted tabular-nums text-pretty" data-design-text-token="body-md">
+                  طراحی اختصاصی نجاری، نورپردازی معماری، انتخاب سنگ و مبلمان هم‌راستا با زبان کلی بنا. · ۳ تا ۶ ماه
+                </p>
+                <span class="md:col-span-1 flex justify-end">
+                  <span class="material-symbols-outlined text-title-md text-light-on-surface disc-icon" aria-hidden="true">add</span>
+                </span>
+              </button>
+              <div class="disc-panel pt-md max-w-prose" hidden>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  طراحی جزئیات کابینت، کمدهای توکار، پروفیل‌های نور خطی و انتخاب متریال‌های لمس‌پذیر متناسب با اقلیم و کاربری فضا.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Design-Build Process (Warm Limestone #EAE3D6 Band — 4-Column Hairline Flow) -->
+      <section aria-label="فرآیند همکاری در سارنگ" class="bg-light-surface border-t border-b border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            فرآیند همکاری در سارنگ
+          </h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-xl">
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze-hover tabular-nums" data-design-text-token="label-lg">۰۱. شناخت و امکان‌سنجی</span>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                بازدید میدانی از زمین، تحلیل ضوابط شهری و هم‌راستاسازی اهداف با بودجه و زمان‌بندی.
+              </p>
+            </div>
+
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze-hover tabular-nums" data-design-text-token="label-lg">۰۲. طراحی و هم‌اندیشی</span>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                تدوین کانسپت معماری، ارائه تصاویر رندر و نمونه‌متریال‌ها تا تایید نهایی کارفرما.
+              </p>
+            </div>
+
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze-hover tabular-nums" data-design-text-token="label-lg">۰۳. مهندسی و برنامه‌ریزی</span>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                تهیه نقشه‌های اجرایی دقیق (BIM)، جدول مقادیر مصالح (متره و برآورد) و زمان‌بندی ساخت.
+              </p>
+            </div>
+
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze-hover tabular-nums" data-design-text-token="label-lg">۰۴. اجرا و تحویل کلید</span>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                مدیریت کارگاه، کنترل کیفیت روزانه اتصالات و تحویل بی‌نقص همراه با دفترچه نگهداری بنا.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Materiality & Craft Library (Deep Charcoal #191816 Contrast Band) -->
+      <section aria-label="زبان متریال در پروژه‌های ما" class="bg-dark-canvas text-dark-on-surface py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <div class="flex flex-col gap-xs">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+              زبان متریال در پروژه‌های ما
+            </h2>
+            <p class="font-body text-body-lg text-dark-muted max-w-prose" data-design-text-token="body-lg">
+              انتخاب متریال برای ما تصمیم تزیینی نیست؛ بخشی از سازه و طول عمر بناست.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
+            <div class="flex flex-col gap-sm">
+              <div class="overflow-hidden rounded border border-dark-border bg-dark-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB25ECCncZzmoK1LXIDHA-q6sf77WbSBO2UiNZQEdhwIzcL_7FehwwgDgeBNA7Xl9YloDmHf3epAXmQ153qAmASAwmwlKN7WFjVlhfPiIp28-7h9PaDhjjh-lT1m2fYO5h8tS8KDRx7pyE3B2l2rtnq0EN0J9M_EeFsHA6BUB54QtRlaV1p6JFECWohMrYw9NiIl5UVHz0RDQwzKV4E2braGfohX_j7naetNOz5-hw8ovcERhwDHFEVNAvc" alt="بافت ماکرو سنگ تراورتن عباس‌آباد و آتشکوه" class="w-full h-full object-cover" data-stitch-original-src="df51eb14703b57cf===../../images/swatch_travertine.jpg">
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface pt-xs" data-design-text-token="title-md">تراورتن عباس‌آباد و آتشکوه</h3>
+              <p class="font-label text-label-sm text-dark-muted" data-design-text-token="label-sm">نما و سطوح داخلی</p>
+            </div>
+
+            <div class="flex flex-col gap-sm">
+              <div class="overflow-hidden rounded border border-dark-border bg-dark-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm1IDZglFZrFT6I4YKXRi8qVLph1aZrVuaPiLmPy0jMXL9oe0XmDMLCsMwyPVib8ghs7wKLHMRfLpcPBTC1piyUoRWLb-NR3EekS1Is0fHTxHt1tLnXO_q00K17oe4QS_2Kvgex5Xg8r5ABsbTQJc0Dv2Dg5Sv7-7tOHdyhNUNmr_nyK9mSAGvtnLw6cGB_eBvvM0wJveKhP0Hnu5byMIvXAz4mgkL_3IshJU_eXoPiwuxSlYCxvzx" alt="بافت ماکرو بتن اکسپوز معماری" class="w-full h-full object-cover" data-stitch-original-src="9dc13df21ea83197===../../images/swatch_concrete.jpg">
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface pt-xs" data-design-text-token="title-md">بتن اکسپوز معماری</h3>
+              <p class="font-label text-label-sm text-dark-muted" data-design-text-token="label-sm">سازه و فضاهای مینیمال</p>
+            </div>
+
+            <div class="flex flex-col gap-sm">
+              <div class="overflow-hidden rounded border border-dark-border bg-dark-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfCNPrSM6Q9YU79g2S3BxrW3NxWhFXJHURPH-QFppXba7gzs_uhARuZdZgfpSygt8aeNLjwSjnJRCGkgO3nZIlVIeKyxh8d_2lqnCNG8KwZBApwkvXw0ULPDE985-y07NMUs0zGOssBkNYJjf9Id2-k7pvuppraD8_m40H2s_VZHCq1JQUZ-pMPvPxsVnR83dgPZyFNo54ARR25gaFOYBBl0Eo-wOmWPjeBwbDOrhnnrv70xQ3" alt="بافت ماکرو چوب طبیعی گردو و بلوط" class="w-full h-full object-cover" data-stitch-original-src="d427ddaf6053dde6===../../images/swatch_walnut.jpg">
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface pt-xs" data-design-text-token="title-md">چوب طبیعی گردو و بلوط</h3>
+              <p class="font-label text-label-sm text-dark-muted" data-design-text-token="label-sm">سقف، درها و نجاری اختصاصی</p>
+            </div>
+
+            <div class="flex flex-col gap-sm">
+              <div class="overflow-hidden rounded border border-dark-border bg-dark-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDoiYqeplK-0hdsTB2R6aYRrsC1rbe-FcDZDLySW04FZNVOfyYFZ7GhjLzoUwopjNEGj5xuD-FZXHvP3r7qNYry-i3Av_Tv3MZ7pNuvzYeDiapNUVO38CMs94FUN4cuEnjlgORRjImUU8NiLc39SvYjzYVQFKw7XzbzrghZjbetPV9tub3FlCy-x_iUTbftDuv48ZRP8Wmd94tD5Nke0H1Y6NQ-9FYFHNxJ83hvg8637egqNhnnQw" alt="بافت ماکرو برنز و فولاد اکسیدشده" class="w-full h-full object-cover" data-stitch-original-src="8c4dc13e45145f12===../../images/swatch_bronze.jpg">
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface pt-xs" data-design-text-token="title-md">برنز و فولاد اکسیدشده</h3>
+              <p class="font-label text-label-sm text-dark-muted" data-design-text-token="label-sm">جزئیات نما، نرده و دستگیره‌ها</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Projects by Service & Category (Interactive Filter Bar + 3-Column Gallery) -->
+      <section id="gallery" class="bg-light-canvas py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-lg border-b border-light-border pb-lg">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              نمونه‌پروژه‌های اجراشده
+            </h2>
+
+            <!-- Functional Segmented Filter Bar -->
+            <div class="flex flex-wrap gap-xs" role="group" aria-label="فیلتر دسته‌بندی پروژه‌ها">
+              <button type="button" data-filter="all" class="filter-btn bg-dark-canvas text-dark-on-surface border border-dark-canvas px-md py-2 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">همه پروژه‌ها</button>
+              <button type="button" data-filter="residential" class="filter-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">مسکونی</button>
+              <button type="button" data-filter="villa" class="filter-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">ویلایی</button>
+              <button type="button" data-filter="commercial" class="filter-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">اداری و تجاری</button>
+              <button type="button" data-filter="renovation" class="filter-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">بازسازی</button>
+            </div>
+          </div>
+
+          <!-- 3x2 Project Gallery -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-lg gap-y-xl">
+            <button type="button" data-category="villa" data-project-title="ویلای سنگ و سرو" data-project-meta="ویلایی · لواسان · ۶۸۰ مترمربع · ۱۴۰۳" data-project-img="../../images/project_lavasan.jpg" class="project-tile group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNB-4gig6L580JgCgE2XoiNbub_337BLoHtLw-W8jRtNxHTm0mIKV0hhtr0jThEv_NJoseKhfJrSXSmVvROEptoqwZXIjZmFGPebn2UqyuZmTo2Dvk5Nk60ET73vRxOyylXnRjfZqiWAdBoXZWL9Pt-KXmT4anPfp0DqBUa5OQ1JuSoqA65FeXO6bthNnXuVq2DnlDLcPfJwsulqwhs9oMUqpi24QMzlikD25ms1kraRNBeEmze2UZrQ" alt="ویلای سنگ و سرو" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="28e88bd4e51ca75a===../../images/project_lavasan.jpg">
+              </div>
+              <span class="font-label text-label-sm text-light-muted tabular-nums pt-xs" data-design-text-token="label-sm">ویلایی · لواسان · ۶۸۰ مترمربع · ۱۴۰۳</span>
+              <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">ویلای سنگ و سرو</h3>
+            </button>
+
+            <button type="button" data-category="residential" data-project-title="ساختمان مسکونی فرشته" data-project-meta="مسکونی · تهران · ۳,۴۰۰ مترمربع · ۱۴۰۳" data-project-img="../../images/project_fereshteh.jpg" class="project-tile group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMFm9wFj5Nvx2ZONVSpP_cAA8VtPg4MAocggsBByaUbOTFqjLZ3ijEJhZ67huVFiIWGtqWYzz5yRbWlmNL7ACzZYn8jTaz2ZMYt6Jo1qYjr_EYjMq1bExTbDfmTONqB3Wz6IfyJkIIHEtb1hiItI7bkgzm2HiH4c5GsEEhMikUfYv34qZqR_0woNBSlhOxi0bO1nR5FIOUOhZ0ZuKLgdRFcUFKuBb9alJNj11QmNjyQP0sjudH2HmMgfE" alt="ساختمان مسکونی فرشته" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="2bb8a6fed5d6868e===../../images/project_fereshteh.jpg">
+              </div>
+              <span class="font-label text-label-sm text-light-muted tabular-nums pt-xs" data-design-text-token="label-sm">مسکونی · تهران · ۳,۴۰۰ مترمربع · ۱۴۰۳</span>
+              <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">ساختمان مسکونی فرشته</h3>
+            </button>
+
+            <button type="button" data-category="commercial" data-project-title="دفتر مرکزی گروه آوا" data-project-meta="اداری · جردن · ۱,۱۲۰ مترمربع · ۱۴۰۲" data-project-img="../../images/project_ava_office.jpg" class="project-tile group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLECnBqCagxDVeZq3oLp5em38XVut84ldYKRkfKATCwt27nV7DcA8AGXt3pvMGqXk9Rp2R8WG_pLVOpCbBibbQr7zRXfUS-aZb19ltWcvsWPuZfRq46td9jZ6E6hlTOUOWKg1Mdk1uoOZKgkstHF3z5ntS1-GoSIcv4MRgRnoZvfX30VIC_D_KdNTyWWvEQlgd2o0gvx12YKsyFDGfxIPfAVz7HU_VySG1bpewl1qsZmUt_OKE-ah7blt8xQ" alt="دفتر مرکزی گروه آوا" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="fcd4787de031b789===../../images/project_ava_office.jpg">
+              </div>
+              <span class="font-label text-label-sm text-light-muted tabular-nums pt-xs" data-design-text-token="label-sm">اداری · جردن · ۱,۱۲۰ مترمربع · ۱۴۰۲</span>
+              <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">دفتر مرکزی گروه آوا</h3>
+            </button>
+
+            <button type="button" data-category="renovation" data-project-title="بازسازی خانه باغ نیاوران" data-project-meta="بازسازی · نیاوران · ۴۹۰ مترمربع · ۱۴۰۲" data-project-img="../../images/project_niavaran.jpg" class="project-tile group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_Q3ydt3GukWrUxl4U10Ae9USkcU1y3HLz7jH5wCtVW6e0Yq8hZncFcxdYOYhC5hEK-TrWZhVHx9PNPSiCmst2S2KCxqGX88bRabKigAav_o2aOzO4gvo7yiz-GZ-YKpHOJ-OsAZoTqFLfuZO0T5_X_PrlfcNiXhbeXbcf6puqBfKvDOMHG_o744W9UODH-75dtsqyZdz-n0E0IWzUIKwQrdcS-7T3d12t6-gzFDDrkbV8UjeCZ2b72q4" alt="بازسازی خانه باغ نیاوران" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="d9fe266ff6bd8bd0===../../images/project_niavaran.jpg">
+              </div>
+              <span class="font-label text-label-sm text-light-muted tabular-nums pt-xs" data-design-text-token="label-sm">بازسازی · نیاوران · ۴۹۰ مترمربع · ۱۴۰۲</span>
+              <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">بازسازی خانه باغ نیاوران</h3>
+            </button>
+
+            <button type="button" data-category="residential" data-project-title="آپارتمان باغ زعفرانیه" data-project-meta="مسکونی · زعفرانیه · ۲,۱۰۰ مترمربع · ۱۴۰۱" data-project-img="../../images/project_zaferanieh.jpg" class="project-tile group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxZWIWGikzKq-gKvLe1UmgeYS0cchIvzQFtmKAzGAEw-BZ6M7BKY_NwFWaA97X3JpFgYBI7OnrQnXdZZqB5K0HaclgNBDfONaUy76w-NPuPFZ3PhqpPkahT_mcDuu6SsHaiF5CmHhlicCbXllSc603e2ZRvG7So86WrQb_C5jHOJC86EpPbOc6KEeLfJQ3WJlAh4yFpsTNxr4FBvOPpkLA-Tv4rbTcR6dyMJRejdjilXBB_3Qh-5YKnrGmdQ" alt="آپارتمان باغ زعفرانیه" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="50dda41e0f867dcc===../../images/project_zaferanieh.jpg">
+              </div>
+              <span class="font-label text-label-sm text-light-muted tabular-nums pt-xs" data-design-text-token="label-sm">مسکونی · زعفرانیه · ۲,۱۰۰ مترمربع · ۱۴۰۱</span>
+              <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">آپارتمان باغ زعفرانیه</h3>
+            </button>
+
+            <button type="button" data-category="commercial" data-project-title="گالری هنری الهیه" data-project-meta="اداری و تجاری · الهیه · ۶۴۰ مترمربع · ۱۴۰۲" data-project-img="../../images/project_elahiyeh_gallery.jpg" class="project-tile group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrnsmEI1qByCAJnpVAwzHq5MURDJbR1I56JFVT_wIhCOgMa4rPw_6l19sjudxERRMBpZtXE6lQ9LyiVqT9cLFGBZXBJZoHd2w9JwNHS5dRlWrbzGdN-Xdt1yyyTkhWE3ItpuAAl200Y7_W1EjBTtuvqS5oeUcaj5bCB35IjKeHG0qcB4yZCVVg3NBYQrTz-DLn__myfZ4NhqYWs1aCOGht0OggCd7ClgVeH4jCmYkG3QGe8qQoD5LQ_YQzwHjwBQpX" alt="گالری هنری الهیه" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="e918bde95b81025a===../../images/project_elahiyeh_gallery.jpg">
+              </div>
+              <span class="font-label text-label-sm text-light-muted tabular-nums pt-xs" data-design-text-token="label-sm">اداری و تجاری · الهیه · ۶۴۰ مترمربع · ۱۴۰۲</span>
+              <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">گالری هنری الهیه</h3>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Collaboration Models (2-Column Editorial Hairline Split) -->
+      <section aria-label="مدل‌های همکاری" class="bg-light-canvas border-t border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            مدل‌های همکاری
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x md:divide-x-reverse divide-light-border border-t border-b border-light-border">
+            <!-- Model 1: Design Only -->
+            <div class="py-xl md:pl-xl flex flex-col justify-between gap-lg">
+              <div class="flex flex-col gap-md">
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                  همکاری طراحی (Design Only)
+                </h3>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  مناسب کارفرمایانی که تیم یا پیمانکار اجرایی اختصاصی دارند.
+                </p>
+                <ul class="divide-y divide-light-border border-t border-b border-light-border">
+                  <li class="py-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">طراحی کامل معماری، سازه و تأسیسات</li>
+                  <li class="py-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">تهیه دفترچه جزئیات اجرایی و متریال</li>
+                  <li class="py-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">نظارت عالیه دوره‌ای بر مطابقت طرح و اجرا</li>
+                </ul>
+              </div>
+              <div>
+                <a href="../sareng-consultation/SarengConsultation.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center border border-light-on-surface text-light-on-surface hover:bg-light-surface transition-colors duration-micro ease-micro px-lg py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">مشاوره برای طراحی</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Model 2: Design-Build -->
+            <div class="py-xl md:pr-xl flex flex-col justify-between gap-lg">
+              <div class="flex flex-col gap-md">
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                  طراحی و اجرای یکپارچه (Design-Build)
+                </h3>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  سپردن مسئولیت کامل پروژه از ایده اولیه تا تحویل کلید به یک تیم واحد.
+                </p>
+                <ul class="divide-y divide-light-border border-t border-b border-light-border">
+                  <li class="py-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">کاهش ریسک تداخل بین طراح و مجری</li>
+                  <li class="py-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">شفافیت کامل هزینه‌ها و خرید مستقیم مصالح</li>
+                  <li class="py-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">تعهد به جدول زمان‌بندی و گارانتی اجرایی</li>
+                </ul>
+              </div>
+              <div>
+                <a href="../sareng-consultation/SarengConsultation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-lg py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">مشاوره برای طراحی و اجرا</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Conversion CTA Band (Warm Limestone #EAE3D6) -->
+      <section class="bg-light-surface border-t border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-xl">
+            <div class="lg:col-span-8 flex flex-col gap-md">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                نیاز به برآورد اولیه زمان و هزینه پروژه دارید؟
+              </h2>
+              <p class="font-body text-body-lg text-light-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                مشخصات زمین یا ملک خود را ارسال کنید تا در یک جلسه ۴۵ دقیقه‌ای رایگان، مناسب‌ترین مسیر طراحی و اجرا را پیشنهاد دهیم.
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col items-start lg:items-end gap-md">
+              <a href="../sareng-consultation/SarengConsultation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-lg py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">رزرو جلسه مشاوره</span>
+              </a>
+              <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">
+                ۰۲۱-۲۲۰۴۸۹۱۰ · info@sarengstudio.ir
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 9. Quiet Deep Charcoal Footer (#191816) -->
+    <footer class="bg-dark-canvas text-dark-on-surface pt-2xl pb-lg">
+      <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-xl">
+          <!-- Col 1: Brand -->
+          <div class="lg:col-span-4 flex flex-col gap-sm">
+            <span class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">سارنگ</span>
+            <p class="font-body text-body-md text-dark-muted max-w-sm text-pretty" data-design-text-token="body-md">
+              گروه معماری و ساخت‌وساز تخصصی در پروژه‌های مسکونی، ویلایی و اداری معاصر.
+            </p>
+          </div>
+
+          <!-- Col 2: Pages -->
+          <div class="lg:col-span-2 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">صفحات</h3>
+            <ul class="flex flex-col gap-xs">
+              <li><a href="../sareng-home/SarengHome.html" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">خانه</a></li>
+              <li><a href="../sareng-about/SarengAbout.html" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">درباره ما</a></li>
+              <li><a href="#hero" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">خدمات</a></li>
+              <li><a href="../sareng-consultation/SarengConsultation.html" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">درخواست مشاوره</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: HQ -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">دفتر مرکزی</h3>
+            <p class="font-body text-label-sm text-dark-muted text-pretty" data-design-text-token="label-sm">
+              تهران، الهیه، خیابان فرشته، پلاک ۲۸، طبقه چهارم
+            </p>
+            <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">
+              شنبه تا چهارشنبه ۹:۰۰ تا ۱۸:۰۰
+            </p>
+          </div>
+
+          <!-- Col 4: Direct Contact -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">ارتباط مستقیم</h3>
+            <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">۰۲۱-۲۲۰۴۸۹۱۰</p>
+            <p class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">info@sarengstudio.ir</p>
+            <p class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">اینستاگرام · لینکدین</p>
+          </div>
+        </div>
+
+        <!-- Bottom Quiet Bar -->
+        <div class="border-t border-dark-border pt-md flex flex-col sm:flex-row items-center justify-between gap-sm">
+          <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">
+            © ۱۴۰۴ گروه معماری و ساخت‌وساز سارنگ — تمام حقوق محفوظ است.
+          </p>
+          <a href="#hero" class="font-label text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">
+            EN | فا
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Project Detail Lightbox Modal -->
+  <div id="project-lightbox" class="fixed inset-0 z-50 bg-dark-canvas/85 flex items-center justify-center p-md" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="bg-light-canvas border border-light-border rounded max-w-3xl w-full p-lg flex flex-col gap-md">
+      <div class="flex items-start justify-between gap-md">
+        <div class="flex flex-col gap-xs">
+          <span id="lightbox-meta" class="font-label text-label-sm text-light-muted tabular-nums"></span>
+          <h3 id="lightbox-title" class="font-headline text-headline-md text-light-on-surface"></h3>
+        </div>
+        <button id="lightbox-close" type="button" aria-label="بستن پیش‌نمایش" class="inline-flex items-center justify-center w-10 h-10 border border-light-border text-light-on-surface hover:border-light-on-surface rounded-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="overflow-hidden rounded border border-light-border aspect-[16/10] bg-light-surface">
+        <img id="lightbox-img" src alt class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var datum = document.getElementById('scroll-datum');
+      if (datum) {
+        var updateProgress = function () {
+          var scrollTop = window.scrollY || document.documentElement.scrollTop;
+          var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          var progress = docHeight > 0 ? Math.min(1, Math.max(0.05, scrollTop / docHeight)) : 0.18;
+          datum.style.transform = 'scaleX(' + progress + ')';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        updateProgress();
+      }
+
+      document.querySelectorAll('.disc-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var expanded = trigger.getAttribute('aria-expanded') === 'true';
+          var panel = trigger.parentElement.querySelector('.disc-panel');
+          var icon = trigger.querySelector('.disc-icon');
+          trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          if (panel) panel.hidden = expanded;
+          if (icon) icon.textContent = expanded ? 'add' : 'remove';
+        });
+      });
+
+      var filterButtons = document.querySelectorAll('.filter-btn');
+      var projectTiles = document.querySelectorAll('.project-tile');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (other) {
+            other.classList.remove('bg-dark-canvas', 'text-dark-on-surface', 'border-dark-canvas');
+            other.classList.add('bg-light-canvas', 'text-light-on-surface', 'border-light-border');
+          });
+          btn.classList.remove('bg-light-canvas', 'text-light-on-surface', 'border-light-border');
+          btn.classList.add('bg-dark-canvas', 'text-dark-on-surface', 'border-dark-canvas');
+
+          projectTiles.forEach(function (tile) {
+            var cat = tile.getAttribute('data-category');
+            tile.hidden = !(filter === 'all' || cat === filter);
+          });
+        });
+      });
+
+      var lightbox = document.getElementById('project-lightbox');
+      var lbTitle = document.getElementById('lightbox-title');
+      var lbMeta = document.getElementById('lightbox-meta');
+      var lbImg = document.getElementById('lightbox-img');
+      var lbClose = document.getElementById('lightbox-close');
+
+      projectTiles.forEach(function (tile) {
+        tile.addEventListener('click', function () {
+          if (!lightbox) return;
+          lbTitle.textContent = tile.getAttribute('data-project-title');
+          lbMeta.textContent = tile.getAttribute('data-project-meta');
+          lbImg.src = tile.getAttribute('data-project-img');
+          lbImg.alt = tile.getAttribute('data-project-title');
+          lightbox.hidden = false;
+        });
+      });
+
+      if (lbClose && lightbox) {
+        lbClose.addEventListener('click', function () { lightbox.hidden = true; });
+        lightbox.addEventListener('click', function (e) { if (e.target === lightbox) lightbox.hidden = true; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lightbox.hidden = true; });
+      }
+    })();
+  </script>
+
+
+</body></html>

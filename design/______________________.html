@@ -1,0 +1,632 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سارنگ — درخواست مشاوره</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cd27327d84cdf359===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bronze': '#9E5B3C',
+        'bronze-hover': '#80472E',
+        'success': '#2F6B4F',
+        'error': '#9B342E',
+        'light-canvas': '#F4F0E8',
+        'light-surface': '#EAE3D6',
+        'light-border': '#D5CCBC',
+        'light-on-surface': '#1B1917',
+        'light-muted': '#665F56',
+        'light-primary': '#9E5B3C',
+        'light-on-primary': '#F4F0E8',
+        'dark-canvas': '#191816',
+        'dark-surface': '#24221E',
+        'dark-border': '#36332D',
+        'dark-on-surface': '#F4F0E8',
+        'dark-muted': '#B8B0A4',
+        'dark-primary': '#9E5B3C',
+        'dark-on-primary': '#F4F0E8',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '6px',
+      },
+      spacing: {
+        'xs': '8px',
+        'sm': '16px',
+        'md': '24px',
+        'lg': '32px',
+        'xl': '48px',
+        '2xl': '64px',
+        '3xl': '96px',
+        '4xl': '128px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.25', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '1.25', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '1.25', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '1.7', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.7', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '1.4', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '1.5', fontWeight: '400' }],
+        'en-display': ['36px', { lineHeight: '1.2', fontWeight: '600' }],
+        'en-display-mobile': ['28px', { lineHeight: '1.2', fontWeight: '600' }],
+        'en-label': ['13px', { lineHeight: '1.4', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'reveal': '750ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-canvas text-light-on-surface font-body antialiased selection:bg-bronze selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Ultra-thin Scroll Progress Line + Sticky Header (Exact 3-Zone RTL Contract) -->
+    <div class="sticky top-0 z-50 bg-light-canvas border-b border-light-border">
+      <div class="w-full h-0.5 bg-light-border relative overflow-hidden">
+        <div id="scroll-datum" class="h-full bg-bronze origin-right transition-transform duration-micro ease-micro" style="transform: scaleX(0.18);"></div>
+      </div>
+      <header class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl h-20 flex items-center justify-between gap-md">
+        <!-- Zone 1 (Right / Start): Wordmark only -->
+        <a href="../sareng-home/SarengHome.html" class="font-headline text-headline-md text-light-on-surface tracking-tight whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+          <span data-design-text-token="headline-md">سارنگ</span>
+        </a>
+
+        <!-- Zone 2 (Center): 3 single-line text links -->
+        <nav aria-label="منوی اصلی">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-lg md:gap-xl">
+            <li>
+              <a href="../sareng-home/SarengHome.html" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">خانه</span>
+              </a>
+            </li>
+            <li>
+              <a href="../sareng-about/SarengAbout.html" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">درباره ما</span>
+              </a>
+            </li>
+            <li>
+              <a href="../sareng-home/SarengHome.html#services" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">خدمات</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Zone 3 (Left / End): Active Primary CTA + subtle language toggle -->
+        <div class="flex items-center gap-md">
+          <button id="lang-toggle" type="button" class="font-label text-label-sm text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro whitespace-nowrap px-xs py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-label="تغییر زبان به انگلیسی">
+            <span data-design-text-token="label-sm">EN | فا</span>
+          </button>
+          <a href="#consultation-form" aria-current="page" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-dark-canvas text-dark-on-surface hover:bg-bronze-hover transition-colors duration-micro ease-micro px-md py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">درخواست مشاوره</span>
+          </a>
+        </div>
+      </header>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- 2. Minimal Editorial Page Hero -->
+      <section class="bg-light-canvas pt-2xl pb-xl lg:pt-3xl lg:pb-2xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-md">
+          <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">
+            شروع همکاری · جلسه ۴۵ دقیقه‌ای رایگان
+          </p>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+            درباره پروژه خود با ما صحبت کنید
+          </h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-muted max-w-prose text-pretty">
+            مشخصات اولیه زمین یا پروژه را وارد کنید تا معماران ارشد سارنگ ظرف ۲۴ ساعت کاری برای هماهنگی جلسه حضوری یا آنلاین با شما تماس بگیرند.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. Main Consultation Workspace (12-Column Asymmetric Split) -->
+      <section id="consultation-form" class="bg-light-canvas border-t border-light-border py-xl lg:py-2xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-start gap-xl lg:gap-xl">
+
+            <!-- Right Primary Column (7 cols): Clean Structured Inquiry Form -->
+            <div class="lg:col-span-7">
+              <form id="inquiry-form" novalidate class="flex flex-col gap-xl">
+
+                <!-- 01. اطلاعات تماس -->
+                <fieldset class="flex flex-col gap-lg pb-xl border-b border-light-border">
+                  <legend class="font-headline text-headline-md text-light-on-surface mb-sm tabular-nums" data-design-text-token="headline-md">
+                    ۰۱. اطلاعات تماس
+                  </legend>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                    <div class="flex flex-col gap-xs">
+                      <label for="full-name" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                        نام و نام خانوادگی *
+                      </label>
+                      <input id="full-name" name="fullName" type="text" required placeholder="مثال: علی محمدی" class="w-full bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface placeholder:text-light-muted/70">
+                      <p id="err-full-name" class="hidden items-center gap-xs font-label text-label-sm text-error" role="alert">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">error</span>
+                        <span>لطفاً نام و نام خانوادگی خود را وارد کنید.</span>
+                      </p>
+                    </div>
+
+                    <div class="flex flex-col gap-xs">
+                      <label for="phone" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                        شماره تماس *
+                      </label>
+                      <input id="phone" name="phone" type="tel" required dir="ltr" placeholder="۰۹۱۲۱۲۳۴۵۶۷" class="w-full text-right bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface tabular-nums placeholder:text-light-muted/70">
+                      <p id="err-phone" class="hidden items-center gap-xs font-label text-label-sm text-error" role="alert">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">error</span>
+                        <span>لطفاً یک شماره تماس معتبر وارد کنید.</span>
+                      </p>
+                    </div>
+
+                    <div class="flex flex-col gap-xs">
+                      <label for="email" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                        آدرس ایمیل *
+                      </label>
+                      <input id="email" name="email" type="email" required dir="ltr" placeholder="example@email.com" class="w-full text-right bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface placeholder:text-light-muted/70">
+                      <p id="err-email" class="hidden items-center gap-xs font-label text-label-sm text-error" role="alert">
+                        <span class="material-symbols-outlined text-title-md" aria-hidden="true">error</span>
+                        <span>لطفاً آدرس ایمیل معتبر وارد کنید.</span>
+                      </p>
+                    </div>
+
+                    <div class="flex flex-col gap-xs">
+                      <label for="location" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                        شهر / محدوده پروژه
+                      </label>
+                      <input id="location" name="location" type="text" placeholder="مثال: تهران، زعفرانیه" class="w-full bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface placeholder:text-light-muted/70">
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- 02. مشخصات پروژه -->
+                <fieldset class="flex flex-col gap-lg pb-xl border-b border-light-border">
+                  <legend class="font-headline text-headline-md text-light-on-surface mb-sm tabular-nums" data-design-text-token="headline-md">
+                    ۰۲. مشخصات پروژه
+                  </legend>
+
+                  <!-- Segmented Selector: Project Type -->
+                  <div class="flex flex-col gap-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">نوع پروژه *</span>
+                    <div class="flex flex-wrap gap-sm" role="group" aria-label="نوع پروژه" data-segmented="project-type">
+                      <button type="button" data-selected="true" class="seg-btn bg-dark-canvas text-dark-on-surface border border-dark-canvas px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">مسکونی</button>
+                      <button type="button" data-selected="false" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">ویلایی</button>
+                      <button type="button" data-selected="false" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">اداری / تجاری</button>
+                      <button type="button" data-selected="false" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">بازسازی و داخلی</button>
+                    </div>
+                  </div>
+
+                  <!-- Segmented Selector: Service Needed -->
+                  <div class="flex flex-col gap-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">خدمت مورد نیاز</span>
+                    <div class="flex flex-wrap gap-sm" role="group" aria-label="خدمت مورد نیاز" data-segmented="service-type">
+                      <button type="button" data-selected="true" data-accent="bronze" class="seg-btn bg-light-primary text-light-on-primary border border-light-primary px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">طراحی معماری</button>
+                      <button type="button" data-selected="false" data-accent="bronze" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">سازه و تأسیسات</button>
+                      <button type="button" data-selected="false" data-accent="bronze" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">اجرای کلیدتحویل</button>
+                      <button type="button" data-selected="false" data-accent="bronze" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">امکان‌سنجی</button>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                    <div class="flex flex-col gap-xs">
+                      <label for="area" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                        متراژ تقریبی (مترمربع)
+                      </label>
+                      <input id="area" name="area" type="text" placeholder="مثال: ۴۵۰" class="w-full bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface tabular-nums placeholder:text-light-muted/70">
+                    </div>
+
+                    <div class="flex flex-col gap-xs">
+                      <label for="budget" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                        برآورد بودجه ساخت یا طراحی
+                      </label>
+                      <select id="budget" name="budget" class="w-full bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface tabular-nums">
+                        <option value>انتخاب بازه بودجه</option>
+                        <option value="under-5">زیر ۵ میلیارد تومان</option>
+                        <option value="5-15">۵ تا ۱۵ میلیارد تومان</option>
+                        <option value="15-40">۱۵ تا ۴۰ میلیارد تومان</option>
+                        <option value="over-40">بالای ۴۰ میلیارد تومان</option>
+                      </select>
+                    </div>
+                  </div>
+                </fieldset>
+
+                <!-- 03. زمان و جزئیات -->
+                <fieldset class="flex flex-col gap-lg">
+                  <legend class="font-headline text-headline-md text-light-on-surface mb-sm tabular-nums" data-design-text-token="headline-md">
+                    ۰۳. زمان و جزئیات
+                  </legend>
+
+                  <!-- Segmented Selector: Meeting Mode -->
+                  <div class="flex flex-col gap-xs">
+                    <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">شیوه برگزاری جلسه</span>
+                    <div class="flex flex-wrap gap-sm" role="group" aria-label="شیوه برگزاری جلسه" data-segmented="meeting-mode">
+                      <button type="button" data-selected="true" class="seg-btn bg-dark-canvas text-dark-on-surface border border-dark-canvas px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">حضوری در استودیو</button>
+                      <button type="button" data-selected="false" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">آنلاین تصویری</button>
+                      <button type="button" data-selected="false" class="seg-btn bg-light-canvas text-light-on-surface border border-light-border hover:border-light-on-surface px-md py-2.5 rounded-sm font-label text-label-lg transition-colors duration-micro ease-micro">تماس تلفنی</button>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="preferred-time" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                      بازه زمانی پیشنهادی
+                    </label>
+                    <select id="preferred-time" name="preferredTime" class="w-full bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface tabular-nums">
+                      <option value="morning">شنبه تا چهارشنبه · صبح ۹:۰۰ تا ۱۳:۰۰</option>
+                      <option value="afternoon">شنبه تا چهارشنبه · عصر ۱۴:۰۰ تا ۱۸:۰۰</option>
+                    </select>
+                  </div>
+
+                  <div class="flex flex-col gap-xs">
+                    <label for="notes" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                      توضیحات کوتاه درباره پروژه
+                    </label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="وضعیت فعلی زمین یا ملک، زمان مدنظر برای شروع و هر نکته کلیدی دیگر..." class="w-full bg-light-canvas border border-light-border focus:border-bronze focus:ring-1 focus:ring-bronze rounded-sm px-sm py-3 font-body text-body-md text-light-on-surface placeholder:text-light-muted/70"></textarea>
+                  </div>
+                </fieldset>
+
+                <!-- Submit Footer Row -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-md pt-md border-t border-light-border">
+                  <p class="flex items-center gap-xs font-body text-label-sm text-light-muted max-w-md" data-design-text-token="label-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-muted shrink-0" aria-hidden="true">lock</span>
+                    <span>اطلاعات شما محرمانه می‌ماند و تنها برای هماهنگی جلسه مشاوره استفاده می‌شود.</span>
+                  </p>
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-lg py-3.5 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">ثبت درخواست مشاوره</span>
+                  </button>
+                </div>
+
+              </form>
+
+              <!-- Interactive Confirmation State (Hidden until valid submit) -->
+              <div id="form-success" hidden class="bg-light-surface border border-light-border rounded p-xl flex flex-col gap-md">
+                <div class="flex items-center gap-sm text-success">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">درخواست مشاوره شما با موفقیت ثبت شد</h2>
+                </div>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  همکاران ما در استودیو سارنگ ظرف ۲۴ ساعت کاری جهت هماهنگی دقیق زمان جلسه با شما تماس خواهند گرفت.
+                </p>
+                <p class="font-label text-label-lg text-light-on-surface tabular-nums pt-sm border-t border-light-border" data-design-text-token="label-lg">
+                  کد پیگیری اختصاصی: SRG-1404-084
+                </p>
+              </div>
+            </div>
+
+            <!-- Left Secondary Column (5 cols): What to Expect & Direct Studio Info -->
+            <aside class="lg:col-span-5 flex flex-col gap-xl">
+              <!-- Sharp 4:3 Meeting Room Photograph -->
+              <div class="overflow-hidden rounded border border-light-border bg-light-surface aspect-[4/3]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgmQK_QEeE1Gs3S3Dd6neVyVJQK3WwmphmWWnbWxPlrGAua9CPteSV5LikPT8Z6EVoZ7HZjxQrVxgq82emrYBbwMAcT1r361eA38AeEQtQMS9ANakPEIiBSqAQ1AMam_Ywd9AXiuf_gt_dhG12pL0GoMFcRVrcKopVX8-ytR4RqCLZXq_xSu2Z5EYWXKJjb-yJ5ZaFPZ1xzkMRGoGayBvuF3bgMqZgMVqmdqNjwc_M8RtgGhU" alt="اتاق جلسات استودیو سارنگ با میز بلوط، دیوار سنگ تراورتن و نمونه‌های متریال" class="w-full h-full object-cover" data-stitch-original-src="85624e0c9f84e06b===../../images/meeting_room.jpg">
+              </div>
+
+              <!-- Block 1: What happens in the session -->
+              <div class="flex flex-col gap-md">
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                  در این جلسه چه می‌گذرد؟
+                </h2>
+                <ol class="divide-y divide-light-border border-t border-b border-light-border">
+                  <li class="py-md flex items-baseline gap-md">
+                    <span class="font-label text-label-lg text-bronze tabular-nums shrink-0" data-design-text-token="label-lg">۰۱.</span>
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">بررسی اولیه ابعاد زمین، کاربری و ضوابط شهرداری</span>
+                  </li>
+                  <li class="py-md flex items-baseline gap-md">
+                    <span class="font-label text-label-lg text-bronze tabular-nums shrink-0" data-design-text-token="label-lg">۰۲.</span>
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">ارائه برآورد واقع‌بینانه از زمان‌بندی و هزینه طراحی تا اجرا</span>
+                  </li>
+                  <li class="py-md flex items-baseline gap-md">
+                    <span class="font-label text-label-lg text-bronze tabular-nums shrink-0" data-design-text-token="label-lg">۰۳.</span>
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">پیشنهاد ساختار همکاری و پاسخ به سوالات فنی شما</span>
+                  </li>
+                </ol>
+              </div>
+
+              <!-- Block 2: Direct Studio Info (Unboxed Clean Metadata) -->
+              <div class="flex flex-col gap-sm pt-md border-t border-light-border">
+                <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">
+                  ارتباط مستقیم با دفتر مرکزی
+                </h2>
+                <p class="font-body text-body-md text-light-muted" data-design-text-token="body-md">
+                  تهران، الهیه، خیابان فرشته، پلاک ۲۸، طبقه چهارم
+                </p>
+                <p class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">
+                  تلفن: ۰۲۱-۲۲۰۴۸۹۱۰
+                </p>
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                  ایمیل: info@sarengstudio.ir
+                </p>
+                <p class="font-body text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">
+                  ساعات کاری: شنبه تا چهارشنبه · ۹:۰۰ تا ۱۸:۰۰
+                </p>
+                <p class="font-label text-label-sm text-bronze tabular-nums pt-xs" data-design-text-token="label-sm">
+                  میانگین زمان پاسخ‌گویی: کمتر از ۲۴ ساعت کاری
+                </p>
+              </div>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Quick Consultation Confirmation Reference Note -->
+      <section aria-label="روند پیگیری پس از ثبت فرم" class="bg-light-canvas pb-2xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl">
+          <div class="bg-light-surface border border-light-border rounded px-lg py-md flex items-center gap-md">
+            <span class="material-symbols-outlined text-title-md text-success shrink-0" aria-hidden="true">check_circle</span>
+            <p class="font-body text-body-md text-light-on-surface tabular-nums text-pretty" data-design-text-token="body-md">
+              پس از ثبت فرم، یک کد پیگیری اختصاصی (نمونه: SRG-1404-084) نمایش داده می‌شود و فایل معرفی کوتاه پروژه‌های سارنگ برای ایمیل شما ارسال می‌گردد.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Frequently Asked Questions Accordion (Warm Limestone #EAE3D6 Band) -->
+      <section aria-label="سوالات متداول پیش از مشاوره" class="bg-light-surface border-t border-b border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            سوالات متداول پیش از مشاوره
+          </h2>
+
+          <div class="divide-y divide-light-border border-t border-b border-light-border">
+            <!-- FAQ 1 (Expanded) -->
+            <div class="py-lg">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="true">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">هزینه جلسه مشاوره اولیه چقدر است؟</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface faq-icon" aria-hidden="true">remove</span>
+              </button>
+              <div class="faq-panel pt-sm max-w-prose">
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  جلسه ۴۵ دقیقه‌ای نخست (حضوری در دفتر فرشته یا به‌صورت آنلاین) برای آشنایی با پروژه و امکان‌سنجی اولیه کاملاً رایگان است.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 (Collapsed) -->
+            <div class="py-lg">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="false">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">آیا خارج از تهران هم پروژه طراحی و اجرا می‌کنید؟</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel pt-sm max-w-prose" hidden>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  بله؛ علاوه بر تهران و لواسان، استودیو سارنگ پروژه‌های ویلایی و شاخص را در شهرهای شمالی و مناطق گردشگری ایران طراحی و نظارت می‌کند.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 (Collapsed) -->
+            <div class="py-lg">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="false">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">مدت زمان طراحی معماری تا آماده شدن نقشه‌های اجرایی چقدر است؟</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel pt-sm max-w-prose" hidden>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  بسته به مقیاس و پیچیدگی پروژه، فرآیند طراحی کانسپت تا نقشه‌های اجرایی فاز دو معمولاً بین ۸ تا ۱۴ هفته زمان می‌برد.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 (Collapsed) -->
+            <div class="py-lg">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-md text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-expanded="false">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">امکان سپردن صفر تا صد طراحی، مجوزها و اجرای کلیدتحویل به سارنگ وجود دارد؟</span>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface faq-icon" aria-hidden="true">add</span>
+              </button>
+              <div class="faq-panel pt-sm max-w-prose" hidden>
+                <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                  بله؛ مدل یکپارچه طراحی و ساخت (Design-Build) در سارنگ شامل اخذ مجوزهای شهرداری، طراحی معماری و سازه، اجرا و تحویل کلید است.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 6. Quiet Deep Charcoal Footer (#191816) -->
+    <footer class="bg-dark-canvas text-dark-on-surface pt-2xl pb-lg">
+      <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-xl">
+          <!-- Col 1: Brand -->
+          <div class="lg:col-span-4 flex flex-col gap-sm">
+            <span class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">سارنگ</span>
+            <p class="font-body text-body-md text-dark-muted max-w-sm text-pretty" data-design-text-token="body-md">
+              گروه معماری و ساخت‌وساز تخصصی در پروژه‌های مسکونی، ویلایی و اداری معاصر.
+            </p>
+          </div>
+
+          <!-- Col 2: Pages -->
+          <div class="lg:col-span-2 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">صفحات</h3>
+            <ul class="flex flex-col gap-xs">
+              <li><a href="../sareng-home/SarengHome.html" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">خانه</a></li>
+              <li><a href="../sareng-about/SarengAbout.html" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">درباره ما</a></li>
+              <li><a href="../sareng-home/SarengHome.html#services" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">خدمات</a></li>
+              <li><a href="#consultation-form" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">درخواست مشاوره</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: HQ -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">دفتر مرکزی</h3>
+            <p class="font-body text-label-sm text-dark-muted text-pretty" data-design-text-token="label-sm">
+              تهران، الهیه، خیابان فرشته، پلاک ۲۸، طبقه چهارم
+            </p>
+            <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">
+              شنبه تا چهارشنبه ۹:۰۰ تا ۱۸:۰۰
+            </p>
+          </div>
+
+          <!-- Col 4: Direct Contact -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">ارتباط مستقیم</h3>
+            <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">۰۲۱-۲۲۰۴۸۹۱۰</p>
+            <p class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">info@sarengstudio.ir</p>
+            <p class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">اینستاگرام · لینکدین</p>
+          </div>
+        </div>
+
+        <!-- Bottom Quiet Bar -->
+        <div class="border-t border-dark-border pt-md flex flex-col sm:flex-row items-center justify-between gap-sm">
+          <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">
+            © ۱۴۰۴ گروه معماری و ساخت‌وساز سارنگ — تمام حقوق محفوظ است.
+          </p>
+          <a href="#consultation-form" class="font-label text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">
+            EN | فا
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var datum = document.getElementById('scroll-datum');
+      if (datum) {
+        var updateProgress = function () {
+          var scrollTop = window.scrollY || document.documentElement.scrollTop;
+          var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          var progress = docHeight > 0 ? Math.min(1, Math.max(0.05, scrollTop / docHeight)) : 0.18;
+          datum.style.transform = 'scaleX(' + progress + ')';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        updateProgress();
+      }
+
+      document.querySelectorAll('[data-segmented]').forEach(function (group) {
+        var buttons = group.querySelectorAll('.seg-btn');
+        buttons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var isBronze = btn.getAttribute('data-accent') === 'bronze';
+            buttons.forEach(function (other) {
+              other.setAttribute('data-selected', 'false');
+              other.classList.remove('bg-dark-canvas', 'text-dark-on-surface', 'border-dark-canvas', 'bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+              other.classList.add('bg-light-canvas', 'text-light-on-surface', 'border-light-border');
+            });
+            btn.setAttribute('data-selected', 'true');
+            btn.classList.remove('bg-light-canvas', 'text-light-on-surface', 'border-light-border');
+            if (isBronze) {
+              btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            } else {
+              btn.classList.add('bg-dark-canvas', 'text-dark-on-surface', 'border-dark-canvas');
+            }
+          });
+        });
+      });
+
+      document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var expanded = trigger.getAttribute('aria-expanded') === 'true';
+          var panel = trigger.parentElement.querySelector('.faq-panel');
+          var icon = trigger.querySelector('.faq-icon');
+          trigger.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          if (panel) panel.hidden = expanded;
+          if (icon) icon.textContent = expanded ? 'add' : 'remove';
+        });
+      });
+
+      var form = document.getElementById('inquiry-form');
+      var successBox = document.getElementById('form-success');
+      if (form && successBox) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameInput = document.getElementById('full-name');
+          var phoneInput = document.getElementById('phone');
+          var emailInput = document.getElementById('email');
+          var errName = document.getElementById('err-full-name');
+          var errPhone = document.getElementById('err-phone');
+          var errEmail = document.getElementById('err-email');
+
+          var valid = true;
+          if (!nameInput.value.trim()) {
+            errName.classList.remove('hidden');
+            errName.classList.add('flex');
+            valid = false;
+          } else {
+            errName.classList.add('hidden');
+            errName.classList.remove('flex');
+          }
+
+          if (!phoneInput.value.trim()) {
+            errPhone.classList.remove('hidden');
+            errPhone.classList.add('flex');
+            valid = false;
+          } else {
+            errPhone.classList.add('hidden');
+            errPhone.classList.remove('flex');
+          }
+
+          if (!emailInput.value.trim() || emailInput.value.indexOf('@') === -1) {
+            errEmail.classList.remove('hidden');
+            errEmail.classList.add('flex');
+            valid = false;
+          } else {
+            errEmail.classList.add('hidden');
+            errEmail.classList.remove('flex');
+          }
+
+          if (valid) {
+            form.hidden = true;
+            successBox.hidden = false;
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

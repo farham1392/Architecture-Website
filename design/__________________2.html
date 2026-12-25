@@ -1,0 +1,656 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سارنگ — درباره ما</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="cd27327d84cdf359===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bronze': '#9E5B3C',
+        'bronze-hover': '#80472E',
+        'success': '#2F6B4F',
+        'error': '#9B342E',
+        'light-canvas': '#F4F0E8',
+        'light-surface': '#EAE3D6',
+        'light-border': '#D5CCBC',
+        'light-on-surface': '#1B1917',
+        'light-muted': '#665F56',
+        'light-primary': '#9E5B3C',
+        'light-on-primary': '#F4F0E8',
+        'dark-canvas': '#191816',
+        'dark-surface': '#24221E',
+        'dark-border': '#36332D',
+        'dark-on-surface': '#F4F0E8',
+        'dark-muted': '#B8B0A4',
+        'dark-primary': '#9E5B3C',
+        'dark-on-primary': '#F4F0E8',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '6px',
+      },
+      spacing: {
+        'xs': '8px',
+        'sm': '16px',
+        'md': '24px',
+        'lg': '32px',
+        'xl': '48px',
+        '2xl': '64px',
+        '3xl': '96px',
+        '4xl': '128px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.25', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '1.25', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '1.25', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '1.7', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.7', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '1.4', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '1.5', fontWeight: '400' }],
+        'en-display': ['36px', { lineHeight: '1.2', fontWeight: '600' }],
+        'en-display-mobile': ['28px', { lineHeight: '1.2', fontWeight: '600' }],
+        'en-label': ['13px', { lineHeight: '1.4', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'reveal': '750ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-canvas text-light-on-surface font-body antialiased selection:bg-bronze selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Ultra-thin Scroll Progress Line + Sticky Header (Exact 3-Zone RTL Contract) -->
+    <div class="sticky top-0 z-50 bg-light-canvas border-b border-light-border">
+      <div class="w-full h-0.5 bg-light-border relative overflow-hidden">
+        <div id="scroll-datum" class="h-full bg-bronze origin-right transition-transform duration-micro ease-micro" style="transform: scaleX(0.18);"></div>
+      </div>
+      <header class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl h-20 flex items-center justify-between gap-md">
+        <!-- Zone 1 (Right / Start): Wordmark only -->
+        <a href="../sareng-home/SarengHome.html" class="font-headline text-headline-md text-light-on-surface tracking-tight whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+          <span data-design-text-token="headline-md">سارنگ</span>
+        </a>
+
+        <!-- Zone 2 (Center): 3 single-line text links -->
+        <nav aria-label="منوی اصلی">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-lg md:gap-xl">
+            <li>
+              <a href="../sareng-home/SarengHome.html" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">خانه</span>
+              </a>
+            </li>
+            <li>
+              <a href="#hero" aria-current="page" class="font-label text-label-lg text-light-on-surface border-b-2 border-bronze pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">درباره ما</span>
+              </a>
+            </li>
+            <li>
+              <a href="../sareng-home/SarengHome.html#services" class="font-label text-label-lg text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro pb-1 whitespace-nowrap">
+                <span data-design-text-token="label-lg">خدمات</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Zone 3 (Left / End): Primary CTA + subtle language toggle -->
+        <div class="flex items-center gap-md">
+          <button id="lang-toggle" type="button" class="font-label text-label-sm text-light-muted hover:text-light-on-surface transition-colors duration-micro ease-micro whitespace-nowrap px-xs py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze" aria-label="تغییر زبان به انگلیسی">
+            <span data-design-text-token="label-sm">EN | فا</span>
+          </button>
+          <a href="#visit-studio" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-md py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">درخواست مشاوره</span>
+          </a>
+        </div>
+      </header>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- 2. Editorial Page Hero (Studio Manifesto + Wide Studio Photo) -->
+      <section id="hero" class="bg-light-canvas pt-2xl pb-2xl lg:pt-3xl lg:pb-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl lg:gap-2xl">
+          <!-- Asymmetric Editorial Intro Header -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-end gap-lg lg:gap-xl">
+            <div class="lg:col-span-7 flex flex-col gap-md">
+              <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">
+                درباره سارنگ · تاسیس ۱۳۹۰ در تهران
+              </p>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                معماری برای ما تنها ساختن فضا نیست؛ خلق کیفیت زیستن است
+              </h1>
+            </div>
+            <div class="lg:col-span-5">
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-muted max-w-prose text-pretty">
+                استودیو سارنگ بیش از ۱۴ سال است که در نقطه‌ی تلاقی هنر معماری و دقت مهندسی سازه فعالیت می‌کند. ما از نخستین خط طراحی تا تحویل کلید، همراه کارفرمایان هستیم تا بناهایی اصیل، کارآمد و ماندگار خلق کنیم.
+              </p>
+            </div>
+          </div>
+
+          <!-- Wide 16:9 Studio Interior Photograph + Caption -->
+          <figure class="flex flex-col gap-sm">
+            <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[16/9]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUnL2d7qiAiQeGunSKTHODjfRBfQY-00iYTEqTC2qmFmGXh2JKfJY9zP_qfzOS7bCgc_doD9BdUaSP2IMeK5eb0ABz6sQ1Kr_Z_SUxu2rZd_i9ML5ZWDu9X2qOIYg8wFjp6QgLYiMRsl_k_f7bfd52hpYe9GSgYGOySVQJHqMbf5_mnEmmyEgHd3RhwGxL88eNXAXVpkfLdQlzPHGS2gFLCkvvgZmd2AeuC6XvYe88Zrecp3-Kn0iz0w" alt="فضای داخلی استودیو و کارگاه متریال سارنگ در تهران با میز بلوط، نمونه‌های سنگ تراورتن و ماکت چوبی" class="w-full h-full object-cover" data-stitch-original-src="f720ea8988b47aba===../../images/studio_interior.jpg">
+            </div>
+            <figcaption class="font-label text-label-sm text-light-muted" data-design-text-token="label-sm">
+              استودیو و کارگاه متریال سارنگ · خیابان فرشته، تهران
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 3. Studio Story & Milestones Timeline (Warm Limestone #EAE3D6 Band) -->
+      <section aria-label="مسیر شکل‌گیری سارنگ" class="bg-light-surface border-t border-b border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            مسیر شکل‌گیری سارنگ
+          </h2>
+
+          <ol class="divide-y divide-light-border border-t border-b border-light-border">
+            <li class="py-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+              <span class="md:col-span-2 font-headline text-headline-md text-bronze tabular-nums" data-design-text-token="headline-md">۱۳۹۰</span>
+              <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">تاسیس آتلیه طراحی</h3>
+              <p class="md:col-span-6 font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                آغاز فعالیت حرفه‌ای با تمرکز بر معماری مسکونی معاصر توسط مهدی کیانی و نیلوفر صادقی.
+              </p>
+            </li>
+
+            <li class="py-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+              <span class="md:col-span-2 font-headline text-headline-md text-bronze tabular-nums" data-design-text-token="headline-md">۱۳۹۴</span>
+              <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">راه‌اندازی بخش مهندسی و اجرا</h3>
+              <p class="md:col-span-6 font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                تشکیل دپارتمان سازه و اجرای کلیدتحویل برای کنترل یکپارچه کیفیت از طرح تا ساخت.
+              </p>
+            </li>
+
+            <li class="py-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+              <span class="md:col-span-2 font-headline text-headline-md text-bronze tabular-nums" data-design-text-token="headline-md">۱۳۹۸</span>
+              <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">نخستین جایزه ملی و توسعه تیم</h3>
+              <p class="md:col-span-6 font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                دریافت تقدیرنامه معماری داخلی و گسترش تیم به ۲۸ معمار، مهندس و سرپرست کارگاه.
+              </p>
+            </li>
+
+            <li class="py-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+              <span class="md:col-span-2 font-headline text-headline-md text-bronze tabular-nums" data-design-text-token="headline-md">۱۴۰۱</span>
+              <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">عبور از ۳۰,۰۰۰ مترمربع اجرا</h3>
+              <p class="md:col-span-6 font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                تکمیل و تحویل موفق پروژه‌های شاخص ویلای سنگ و سرو و مجموعه مسکونی زعفرانیه.
+              </p>
+            </li>
+
+            <li class="py-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+              <span class="md:col-span-2 font-headline text-headline-md text-bronze tabular-nums" data-design-text-token="headline-md">۱۴۰۴</span>
+              <h3 class="md:col-span-4 font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">تاسیس واحد مطالعات اقلیمی و پایداری</h3>
+              <p class="md:col-span-6 font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                استقرار در دفتر جدید الهیه و به‌کارگیری مدل‌سازی BIM و استانداردهای انرژی صفر.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 4. Core Principles (3-Column Hairline Grid — No Card Boxes, No Decorative Icons) -->
+      <section aria-label="اصول کار ما" class="bg-light-canvas py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            اصول کار ما
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۱.</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">صداقت در متریال</h3>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                به زیبایی ذاتی سنگ تراورتن، بتن اکسپوز و چوب طبیعی باور داریم و از پوشش‌های تزیینی و پرهزینه دوری می‌کنیم.
+              </p>
+            </div>
+
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۲.</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">دقت در زمان و بودجه</h3>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                تمامی مراحل اجرا با برنامه زمان‌بندی دقیق، گزارش‌های مالی شفاف و نظارت مهندسی روزانه پیش می‌رود.
+              </p>
+            </div>
+
+            <div class="border-t border-light-border pt-lg flex flex-col gap-sm">
+              <span class="font-label text-label-lg text-bronze tabular-nums" data-design-text-token="label-lg">۰۳.</span>
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">هم‌سازی با اقلیم و نور</h3>
+              <p class="font-body text-body-md text-light-muted text-pretty" data-design-text-token="body-md">
+                جهت‌گیری پنجره‌ها، سایه‌اندازی و جریان هوا بر اساس تحلیل دقیق خورشید و بوم هر پروژه طراحی می‌شوند.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Studio Scale & Interdisciplinary Strength (Deep Charcoal #191816 Contrast Band) -->
+      <section aria-label="ساختار چندتخصصی استودیو" class="bg-dark-canvas text-dark-on-surface py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-2xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-start gap-lg lg:gap-xl">
+            <div class="lg:col-span-6">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                یک تیم چندتخصصی در کنار شما
+              </h2>
+            </div>
+            <div class="lg:col-span-6">
+              <p class="font-body text-body-lg text-dark-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                همکاری روزانه معماران، مهندسان سازه، طراحان داخلی و تیم‌های اجرایی زیر یک سقف باعث می‌شود هیچ ایده طراحی در مرحله ساخت دچار افت کیفیت نشود.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x lg:divide-x-reverse divide-dark-border border-t border-b border-dark-border">
+            <div class="py-lg lg:px-lg first:lg:pr-0 flex flex-col gap-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">۱۴+</span>
+              <span class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">سال سابقه مستمر</span>
+            </div>
+            <div class="py-lg lg:px-lg flex flex-col gap-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">۶۸</span>
+              <span class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">پروژه تحویل‌شده</span>
+            </div>
+            <div class="py-lg lg:px-lg flex flex-col gap-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">۳۴</span>
+              <span class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">معمار و مهندس تمام‌وقت</span>
+            </div>
+            <div class="py-lg lg:px-lg last:lg:pl-0 flex flex-col gap-xs">
+              <span class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">۴۲,۰۰۰</span>
+              <span class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">مترمربع فضای ساخته‌شده</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Leadership & Team (3-Column Editorial Portrait Grid) -->
+      <section id="team" class="bg-light-canvas py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <div class="flex flex-col gap-xs border-b border-light-border pb-lg">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              رهبری و تیم تخصصی
+            </h2>
+            <p class="font-body text-body-md text-light-muted max-w-prose" data-design-text-token="body-md">
+              ترکیبی از تجربه اجرایی و نگاه تازه در معماری معاصر ایران.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-lg gap-y-xl">
+            <!-- Member 1 -->
+            <button type="button" data-team-member="mehdi" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[3/4]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB97QpSBuj-F3uffnSwRWTSQGuXTgE0zUU7aPHnySZcj6YdQMCzlHofiW8HCeOV3YVgq_GjcRKD6FzhG9afRvbJ3wvHVF4zdYKs6pfcUuVj2fuJCmIYvxy-IOInze8mHNakofVu9v_9u35tUM-M9IToA-DwyZKShX_3_fj8cy3FgLeve1RE3MwfCTw7iXq1S-OPRZcAXs5_gmUzPZPRf1E-k_zOdGP7C-j3HcSJHxBjKEGFBw" alt="مهدی کیانی — معمار و هم‌بنیان‌گذار سارنگ" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="18517ddda75bead5===../../images/team_mehdi.jpg">
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">مهدی کیانی</h3>
+                <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">معمار و هم‌بنیان‌گذار · ۱۶ سال سابقه</p>
+                <span class="inline-flex items-center gap-xs font-label text-label-sm text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro pt-1">
+                  <span data-design-text-token="label-sm">مشاهده پروفایل</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">west</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Member 2 -->
+            <button type="button" data-team-member="niloofar" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[3/4]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApRc0UvoxLlCaU02se-mwlQxVAdW7kWXoUaJIUywNxXQ0KHnBa2Tuyqb1Y6Gky1sNcrZKKuVbQv_4jRAuYuIfg8E6-qEiZN0-snvFaF9ZUeXqcje3NRGerAHFyG3iO8tvK0qex05-XkKTjDyxul5x2vv5UOIytT6Cs0Q-rawWpECsjWdFFCv52npufl3jH9l8xO68cS_wxVQrnBADarusn5Ow59u2KLBMRkDYvMM8aQjTFtj1Qog" alt="نیلوفر صادقی — مدیر طراحی و هم‌بنیان‌گذار سارنگ" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="b838de0d00d81ac2===../../images/team_niloofar.jpg">
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">نیلوفر صادقی</h3>
+                <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">مدیر طراحی و هم‌بنیان‌گذار · ۱۵ سال سابقه</p>
+                <span class="inline-flex items-center gap-xs font-label text-label-sm text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro pt-1">
+                  <span data-design-text-token="label-sm">مشاهده پروفایل</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">west</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Member 3 -->
+            <button type="button" data-team-member="arash" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[3/4]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBb-RKaSUH0O1_ZoJku7jymHMIWk-WVDcYRuodUZKbLkoz8pD76IqT9w_woMgdpzTfrUibd1OaJ-r0GtdqPQf43763Bk11hO1RuFmKKK5zTzf5aTqwFjGXR4j6-Mhbh2gEFrBt2jidTXr0EUBJKaDv81XSSSAgvKamUvhzVeLcLP_XuTcyNGOkMzaxjA3i9tqQ9uOzIghPeLEQJ5YUVsCaeQLUugkpD0bmrTU-LO32Rhh5m" alt="آرش تهرانی — مدیر مهندسی سازه و اجرا" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="ee9c210d91e17bc5===../../images/team_arash.jpg">
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">آرش تهرانی</h3>
+                <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">مدیر مهندسی سازه و اجرا · ۱۳ سال سابقه</p>
+                <span class="inline-flex items-center gap-xs font-label text-label-sm text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro pt-1">
+                  <span data-design-text-token="label-sm">مشاهده پروفایل</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">west</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Member 4 -->
+            <button type="button" data-team-member="parisa" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[3/4]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrALUhr9TfTUpPz8fKTg8xeYrUCruDn7RGiIrolz7yr5XwuCcpL_o9s4tODfTaAnTwr0LGRBjEOSWcp5BxcpoiR9mVvALyd2UI8xoKcMJ4HwHSblQPKUNPfnaQzvhzY9AYeaI1jph-MyxbAFwhuHqWevGhM-bGfKJY03vL02eUQQ0PM8lyj9m4U0bM9npPI9SiWC0WRu14wHKDDIRQo6Act3Hq82DVM7_ITNEchv3zpqGt6k9ZY" alt="پریسا فرهادی — سرپرست معماری داخلی" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="7d084eec0e1fc553===../../images/team_parisa.jpg">
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">پریسا فرهادی</h3>
+                <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">سرپرست معماری داخلی · ۱۰ سال سابقه</p>
+                <span class="inline-flex items-center gap-xs font-label text-label-sm text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro pt-1">
+                  <span data-design-text-token="label-sm">مشاهده پروفایل</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">west</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Member 5 -->
+            <button type="button" data-team-member="keyvan" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[3/4]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbmQzCqGWIBritg5VgqIAjCTC6cSz0sGDr_6uAltU7KCWvnXQ7bDvuK7-Ru9Ppez9CRZZbcKIOfAzDWu0jp-2O6VpUGJAwvp3Y0aDJbYWhY8vHRmHmzMsg3Wn3zVeJecnwwfTy8i6bCoeaFMasqNl9J_80z1lpfSlt236uPY7Blir4Of8u1RCPkxz67MQlRd8harDDb6HYNRPEyDWnesNT8WqgOxGDwY7RSaLE5j-UbEd3oQ" alt="کیوان شریفی — مدیر پروژه و برنامه‌ریزی ساخت" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="f19108bee0b31946===../../images/team_keyvan.jpg">
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">کیوان شریفی</h3>
+                <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">مدیر پروژه و برنامه‌ریزی ساخت · ۱۲ سال سابقه</p>
+                <span class="inline-flex items-center gap-xs font-label text-label-sm text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro pt-1">
+                  <span data-design-text-token="label-sm">مشاهده پروفایل</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">west</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Member 6 -->
+            <button type="button" data-team-member="roya" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group text-right flex flex-col gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2 rounded">
+              <div class="w-full overflow-hidden rounded border border-light-border bg-light-surface aspect-[3/4]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV8Fc8wshFeQ5a1WnheMYtB2dCCS-f_j6D5cvvq3bQi00z_lJgLy8hYoxmZziosK5wLGMYp36o8YgwonOAJoF9VWfLhOms-EoEsoD6OYH5L5c82MIx5MlE-qNaaE_AjYTFX3JxovnbrFngOzmGeMilD8MHEJxFnuKiTqBczavrO6SuhQzoGalwG8idWMpf7NM-EGV6YS-OdLEIn9l6M3KbCbtp4wl_HIEaciWvKm9ncabe" alt="رویا امینی — معمار ارشد و پژوهشگر پایداری" class="w-full h-full object-cover transition-transform duration-reveal ease-reveal group-hover:scale-105" data-stitch-original-src="c4d6ffed0e5b3240===../../images/team_roya.jpg">
+              </div>
+              <div class="flex flex-col gap-xs pt-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro" data-design-text-token="title-md">رویا امینی</h3>
+                <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">معمار ارشد و پژوهشگر پایداری · ۹ سال سابقه</p>
+                <span class="inline-flex items-center gap-xs font-label text-label-sm text-light-on-surface group-hover:text-bronze transition-colors duration-micro ease-micro pt-1">
+                  <span data-design-text-token="label-sm">مشاهده پروفایل</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">west</span>
+                </span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Awards & Recognition (Editorial Hairline Table Rows) -->
+      <section aria-label="جوایز و افتخارات" class="bg-light-canvas border-t border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-xl">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            جوایز و افتخارات
+          </h2>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="border-b border-light-border">
+                  <th class="py-sm pl-md font-label text-label-sm text-light-muted font-normal" data-design-text-token="label-sm">سال</th>
+                  <th class="py-sm px-md font-label text-label-sm text-light-muted font-normal" data-design-text-token="label-sm">عنوان جایزه</th>
+                  <th class="py-sm px-md font-label text-label-sm text-light-muted font-normal" data-design-text-token="label-sm">پروژه</th>
+                  <th class="py-sm pr-md font-label text-label-sm text-light-muted font-normal" data-design-text-token="label-sm">بخش</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-border border-b border-light-border">
+                <tr>
+                  <td class="py-lg pl-md font-label text-label-lg text-bronze tabular-nums whitespace-nowrap" data-design-text-token="label-lg">۱۴۰۳</td>
+                  <td class="py-lg px-md font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">رتبه اول جایزه معماری معاصر ایران</td>
+                  <td class="py-lg px-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">ویلای سنگ و سرو</td>
+                  <td class="py-lg pr-md font-body text-label-sm text-light-muted whitespace-nowrap" data-design-text-token="label-sm">بخش مسکونی ویلایی</td>
+                </tr>
+                <tr>
+                  <td class="py-lg pl-md font-label text-label-lg text-bronze tabular-nums whitespace-nowrap" data-design-text-token="label-lg">۱۴۰۲</td>
+                  <td class="py-lg px-md font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">تقدیرنامه دوسالانه طراحی داخلی</td>
+                  <td class="py-lg px-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">دفتر مرکزی گروه آوا</td>
+                  <td class="py-lg pr-md font-body text-label-sm text-light-muted whitespace-nowrap" data-design-text-token="label-sm">فضاهای اداری و کاری</td>
+                </tr>
+                <tr>
+                  <td class="py-lg pl-md font-label text-label-lg text-bronze tabular-nums whitespace-nowrap" data-design-text-token="label-lg">۱۴۰۱</td>
+                  <td class="py-lg px-md font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">فینالیست جشنواره معماری خاورمیانه</td>
+                  <td class="py-lg px-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">ساختمان مسکونی فرشته</td>
+                  <td class="py-lg pr-md font-body text-label-sm text-light-muted whitespace-nowrap" data-design-text-token="label-sm">معماری شهری</td>
+                </tr>
+                <tr>
+                  <td class="py-lg pl-md font-label text-label-lg text-bronze tabular-nums whitespace-nowrap" data-design-text-token="label-lg">۱۳۹۹</td>
+                  <td class="py-lg px-md font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">جایزه ملی مرمت و بازآفرینی</td>
+                  <td class="py-lg px-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">خانه باغ نیاوران</td>
+                  <td class="py-lg pr-md font-body text-label-sm text-light-muted whitespace-nowrap" data-design-text-token="label-sm">احیای بناهای معاصر</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="font-label text-label-sm text-light-muted tabular-nums pt-sm" data-design-text-token="label-sm">
+            عضو جامعه مهندسان معمار ایران · پروانه پایه یک طراحی و نظارت سازه · گواهی سیستم مدیریت کیفیت ISO 9001 · منطبق با استانداردهای BIM
+          </p>
+        </div>
+      </section>
+
+      <!-- 8. Visit Studio & Consultation CTA Band -->
+      <section id="visit-studio" class="bg-light-surface border-t border-light-border py-2xl lg:py-3xl">
+        <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-xl">
+            <div class="lg:col-span-8 flex flex-col gap-md">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                به استودیو سارنگ سر بزنید
+              </h2>
+              <p class="font-body text-body-lg text-light-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                برای دیدن نمونه‌متریال‌ها، بررسی کارهای انجام‌شده و گفت‌وگو درباره پروژه خودتان، یک جلسه حضوری یا آنلاین با معماران ارشد ما رزرو کنید.
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 flex flex-col items-start lg:items-end gap-md">
+              <a href="#visit-studio" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-bronze-hover transition-colors duration-micro ease-micro px-lg py-3 rounded-sm whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bronze focus-visible:ring-offset-2">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">رزرو جلسه مشاوره</span>
+              </a>
+              <p class="font-label text-label-sm text-light-muted tabular-nums" data-design-text-token="label-sm">
+                تهران، الهیه، خیابان فرشته، پلاک ۲۸ · ۰۲۱-۲۲۰۴۸۹۱۰
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 9. Quiet Deep Charcoal Footer (#191816) -->
+    <footer class="bg-dark-canvas text-dark-on-surface pt-2xl pb-lg">
+      <div class="max-w-[1280px] mx-auto px-md md:px-lg lg:px-xl flex flex-col gap-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-xl">
+          <!-- Col 1: Brand -->
+          <div class="lg:col-span-4 flex flex-col gap-sm">
+            <span class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">سارنگ</span>
+            <p class="font-body text-body-md text-dark-muted max-w-sm text-pretty" data-design-text-token="body-md">
+              گروه معماری و ساخت‌وساز تخصصی در پروژه‌های مسکونی، ویلایی و اداری معاصر.
+            </p>
+          </div>
+
+          <!-- Col 2: Pages -->
+          <div class="lg:col-span-2 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">صفحات</h3>
+            <ul class="flex flex-col gap-xs">
+              <li><a href="../sareng-home/SarengHome.html" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">خانه</a></li>
+              <li><a href="#hero" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">درباره ما</a></li>
+              <li><a href="../sareng-home/SarengHome.html#services" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">خدمات</a></li>
+              <li><a href="#visit-studio" class="font-body text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">درخواست مشاوره</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: HQ -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">دفتر مرکزی</h3>
+            <p class="font-body text-label-sm text-dark-muted text-pretty" data-design-text-token="label-sm">
+              تهران، الهیه، خیابان فرشته، پلاک ۲۸، طبقه چهارم
+            </p>
+            <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">
+              شنبه تا چهارشنبه ۹:۰۰ تا ۱۸:۰۰
+            </p>
+          </div>
+
+          <!-- Col 4: Direct Contact -->
+          <div class="lg:col-span-3 flex flex-col gap-sm">
+            <h3 class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">ارتباط مستقیم</h3>
+            <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">۰۲۱-۲۲۰۴۸۹۱۰</p>
+            <p class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">info@sarengstudio.ir</p>
+            <p class="font-body text-label-sm text-dark-muted" data-design-text-token="label-sm">اینستاگرام · لینکدین</p>
+          </div>
+        </div>
+
+        <!-- Bottom Quiet Bar -->
+        <div class="border-t border-dark-border pt-md flex flex-col sm:flex-row items-center justify-between gap-sm">
+          <p class="font-body text-label-sm text-dark-muted tabular-nums" data-design-text-token="label-sm">
+            © ۱۴۰۴ گروه معماری و ساخت‌وساز سارنگ — تمام حقوق محفوظ است.
+          </p>
+          <a href="#hero" class="font-label text-label-sm text-dark-muted hover:text-dark-on-surface transition-colors duration-micro ease-micro" data-design-text-token="label-sm">
+            EN | فا
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Team Member Profile Modal -->
+  <div id="team-modal" class="fixed inset-0 z-50 bg-dark-canvas/80 flex items-center justify-center p-md" hidden role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="bg-light-canvas border border-light-border rounded max-w-2xl w-full p-lg lg:p-xl flex flex-col gap-lg">
+      <div class="flex items-start justify-between gap-md border-b border-light-border pb-md">
+        <div class="flex flex-col gap-xs">
+          <h3 id="modal-name" class="font-headline text-headline-md text-light-on-surface"></h3>
+          <p id="modal-role" class="font-label text-label-sm text-bronze tabular-nums"></p>
+        </div>
+        <button id="modal-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="بستن پروفایل" class="inline-flex items-center justify-center w-10 h-10 border border-light-border text-light-on-surface hover:border-light-on-surface transition-colors duration-micro ease-micro rounded-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-bio" class="font-body text-body-md text-light-muted text-pretty"></p>
+      <p id="modal-edu" class="font-label text-label-sm text-light-on-surface border-t border-light-border pt-md"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var datum = document.getElementById('scroll-datum');
+      if (datum) {
+        var updateProgress = function () {
+          var scrollTop = window.scrollY || document.documentElement.scrollTop;
+          var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          var progress = docHeight > 0 ? Math.min(1, Math.max(0.05, scrollTop / docHeight)) : 0.18;
+          datum.style.transform = 'scaleX(' + progress + ')';
+        };
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        updateProgress();
+      }
+
+      var profiles = {
+        mehdi: {
+          name: 'مهدی کیانی',
+          role: 'معمار و هم‌بنیان‌گذار · ۱۶ سال سابقه',
+          bio: 'دانش‌آموخته کارشناسی ارشد معماری از دانشگاه تهران. تمرکز اصلی او بر تلفیق سنگ بومی، هندسه معاصر و کنترل کیفیت اجرای جزئیات در پروژه‌های ویلایی و مسکونی است.',
+          edu: 'کارشناسی ارشد معماری، دانشگاه تهران · عضو پایه یک نظام مهندسی'
+        },
+        niloofar: {
+          name: 'نیلوفر صادقی',
+          role: 'مدیر طراحی و هم‌بنیان‌گذار · ۱۵ سال سابقه',
+          bio: 'هدایت بخش طراحی کانسپت، مطالعات نور و فضاهای درون‌گرا در سارنگ. آثار او بر آرامش فضایی، تناسبات دقیق و پیوستگی میان معماری و منظر متمرکز است.',
+          edu: 'کارشناسی ارشد معماری، دانشگاه شهید بهشتی'
+        },
+        arash: {
+          name: 'آرش تهرانی',
+          role: 'مدیر مهندسی سازه و اجرا · ۱۳ سال سابقه',
+          bio: 'سرپرستی تیم محاسبات سازه، بهینه‌سازی لرزه‌ای و مدیریت کارگاه‌های اجرایی. او پیوند مستقیم میان نقشه‌های فاز دو و دقت اجرا در سایت را تضمین می‌کند.',
+          edu: 'کارشناسی ارشد مهندسی سازه، دانشگاه صنعتی شریف'
+        },
+        parisa: {
+          name: 'پریسا فرهادی',
+          role: 'سرپرست معماری داخلی · ۱۰ سال سابقه',
+          bio: 'متخصص طراحی فضاهای داخلی، متریال‌شناسی چوب و سنگ، و طراحی نورپردازی معماری در پروژه‌های مسکونی و دفاتر اداری معاصر.',
+          edu: 'کارشناسی ارشد معماری داخلی، دانشگاه هنر تهران'
+        },
+        keyvan: {
+          name: 'کیوان شریفی',
+          role: 'مدیر پروژه و برنامه‌ریزی ساخت · ۱۲ سال سابقه',
+          bio: 'مسئول زمان‌بندی، کنترل بودجه، تدارکات مصالح و گزارش‌دهی شفاف پیشرفت پروژه به کارفرمایان در تمام مراحل اجرای کلیدتحویل.',
+          edu: 'کارشناسی ارشد مدیریت ساخت، دانشگاه علم و صنعت'
+        },
+        roya: {
+          name: 'رویا امینی',
+          role: 'معمار ارشد و پژوهشگر پایداری · ۹ سال سابقه',
+          bio: 'پژوهشگر طراحی اقلیمی، بهینه‌سازی مصرف انرژی و مدلسازی اطلاعات ساختمان (BIM) برای کاهش ردپای کربن بناهای معاصر.',
+          edu: 'کارشناسی ارشد معماری و انرژی، دانشگاه تهران'
+        }
+      };
+
+      var modal = document.getElementById('team-modal');
+      var modalName = document.getElementById('modal-name');
+      var modalRole = document.getElementById('modal-role');
+      var modalBio = document.getElementById('modal-bio');
+      var modalEdu = document.getElementById('modal-edu');
+      var modalClose = document.getElementById('modal-close');
+
+      document.querySelectorAll('[data-team-member]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var data = profiles[btn.getAttribute('data-team-member')];
+          if (!data || !modal) return;
+          modalName.textContent = data.name;
+          modalRole.textContent = data.role;
+          modalBio.textContent = data.bio;
+          modalEdu.textContent = data.edu;
+          modal.hidden = false;
+        });
+      });
+
+      if (modalClose && modal) {
+        modalClose.addEventListener('click', function () { modal.hidden = true; });
+        modal.addEventListener('click', function (e) { if (e.target === modal) modal.hidden = true; });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') modal.hidden = true; });
+      }
+    })();
+  </script>
+
+
+</body></html>
